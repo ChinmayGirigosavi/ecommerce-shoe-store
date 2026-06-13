@@ -1,0 +1,50 @@
+body {
+    margin: 20px auto;
+    background-color: antiquewhite;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container {
+    background-color: whitesmoke;
+    text-align: center;
+    padding: 10px;
+    border: 2px solid white;
+    border-radius: 10px;
+    width: 210px;
+    height: auto;
+}
+
+img {
+    width: 200px;
+    height: 250px;
+    border: none;
+    border-radius: 10px;
+}
+
+h2 {
+    margin: 10px 0;
+    background: linear-gradient(90deg, orange, blue);
+    background-clip: text;
+    color: transparent;
+}
+
+#purchase-btn {
+    margin: 10px 0;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    background-color: goldenrod;
+    font-size: 16px;
+    font-weight: 600;
+    color: whitesmoke;
+}
+
+#popup-error-el {
+    margin: 10px;
+    font-size: 14px;
+    color: red;
+}
